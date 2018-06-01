@@ -29,7 +29,7 @@ cd dev--LTSP
 
 1. Write name for you LTSP client. Click `next`.
 
-1. In Memory size set the RAM you want and click `next`.
+1. In Memory size set the RAM(recommended 512mb) you want and click `next`.
 
 1. Then in the hard disk selected **do not add a virtual hard disk**.
 
