@@ -2,7 +2,7 @@
 
 ## LTSP Server
 
-1. Clone the repository
+1. Clone the repository. We have different branches for different distributions. bionic for ubuntu 18.04 bionic. 
 ```
 git clone https://github.com/docker-scripts/dev--LTSP.git -b bionic
 cd dev--LTSP
