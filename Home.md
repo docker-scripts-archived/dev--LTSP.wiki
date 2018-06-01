@@ -4,7 +4,7 @@
    + https://www.vagrantup.com/downloads.html
    + https://www.virtualbox.org/wiki/Downloads
 
-2. Read the README and documentations of Vagrant and LTSP
+2. Refer to README and documentation of Vagrant and LTSP
    + https://github.com/docker-scripts/dev--LTSP#virtual-ltsp-server
    + https://www.vagrantup.com/docs/
    + http://wiki.ltsp.org/wiki/LTSPedia
