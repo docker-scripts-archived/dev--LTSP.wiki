@@ -1,8 +1,8 @@
 # LTSP Modes of Operation
 
 The mode of operation depends upon whether we have an existing DHCP server in the network or not. If we have an existing DHCP then we don't want LTSP setup to provide DHCP services. Since it could create trouble in our network. LTSP offers 2 modes of operation:
-   - Standalone
-   - Normal
+   - [Standalone](https://github.com/docker-scripts/dev--LTSP/wiki/LTSP-Modes-of-Operation#standalone)
+   - [Normal](https://github.com/docker-scripts/dev--LTSP/wiki/LTSP-Modes-of-Operation#normal)
 
 ## Standalone
 
