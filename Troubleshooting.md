@@ -1,7 +1,7 @@
 # Troubleshooting
 
-Most problems occur with ltsp setup when we miss some of the steps. Try to properly follow all the steps from whichever guide you are referring to install ltsp server.
-Here are some common types of problems and how to solve them -
+Most problems occur with ltsp setup when we miss some of the steps. Try to properly follow all the steps from whichever guide you are referring to install ltsp server. You won't face that problem with virtual ltsp server project as it is using a script to install ltsp to a vagrant box. So no steps would be missed. 
+Still Here are some common types of problems and how to solve them -
 * [Unable to log in with client](https://github.com/docker-scripts/dev--LTSP/wiki/Troubleshooting#1-unable-to-log-in-with-client)
 * [Troubleshooting with a local root shell](https://github.com/docker-scripts/dev--LTSP/wiki/Troubleshooting#2-troubleshooting-with-a-local-root-shell)
 * [Blank screen when booted up and constantly reboot](https://github.com/docker-scripts/dev--LTSP/wiki/Troubleshooting#3-blank-screen-when-booted-up-and-costantly-reboot)
@@ -14,7 +14,9 @@ I have a blog post with all the details - [https://medium.com/@gajbhiyedeepanshu
 
 ## 2. Troubleshooting with a local root shell
 This is how a root shell from ltsp client looks like - 
+
 ![root_shell](https://image.ibb.co/cBf75T/0001rootshell.png)
+
 It is very helpful for debugging the ltsp server from the client. The client boot from the images in `/opt/ltsp/images/`. One can check ssh key, change the root password, etc. There are two possible ways to get one -
    1.  add this in `/var/lib/tftpboot/ltsp/amd64/lts.conf`
 ```
@@ -28,6 +30,7 @@ SCREEN_02=shell
 SCREEN_07=ldm
 ```
 The official guide suggests on using `CTRL+ALT+f2` to get to TTY to log in. But if you are on a VirtualBox that does not work. You have to use `RT_CTRL+f2`.
+
 
 
 ## 3. Blank screen when booted up and costantly reboot
