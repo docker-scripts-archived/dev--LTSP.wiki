@@ -2,11 +2,10 @@
 
 Most problems occur with ltsp setup when we miss some of the steps. Try to properly follow all the steps from whichever guide you are referring to install ltsp server.
 Here are some common types of problems and how to solve them -
-* Unable to log in with client
-* Local root shell on ltsp client
-* Troubleshooting with a local root shell
-* Blank screen when booted up and constantly reboot
-* Getting low-resolution screen on client
+* [Unable to log in with client](https://github.com/docker-scripts/dev--LTSP/wiki/Troubleshooting#1-unable-to-log-in-with-client)
+* [Troubleshooting with a local root shell](https://github.com/docker-scripts/dev--LTSP/wiki/Troubleshooting#2-troubleshooting-with-a-local-root-shell)
+* [Blank screen when booted up and constantly reboot](https://github.com/docker-scripts/dev--LTSP/wiki/Troubleshooting#3-blank-screen-when-booted-up-and-costantly-reboot)
+* [Getting low-resolution screen on client](https://github.com/docker-scripts/dev--LTSP/wiki/Troubleshooting#4-getting-low-resolution-screen-on-client)
 
 ## 1. Unable to log in with client
 This was one of the error that I faced while setting up virtual LTSP server. First, it prompts `permanently added the ECDSA host key for IP address to list of kwown host`. Later prompts `public key denied`
