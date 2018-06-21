@@ -33,7 +33,7 @@ INIT_COMMAND_RM_NBD_CHECKUPDATE="rm -rf /usr/share/ldm/rc.d/I01-nbd-checkupdate"
 This is caused because some code in nbd creates race condition. One can refer [this](https://github.com/NetworkBlockDevice/nbd/issues/59) for more details.
 
 ## 4. Getting low resolution screen on client
-![low-resolution](https://image.ibb.co/mSruKo/how_to_make_it_not_look_like_thus.png)
+![low-resolution](https://image.ibb.co/cHQh5T/how_to_make_it_not_look_like_thus.png)
 This is a common problem when using an old monitors. They tend to use 16 bit colors. This can be fixed by configuring `lts.conf`. It is located in `/var/lib/tftpboot/ltsp/amd64/lts.conf `. You can uncomment these line inside. It will force the client to use the resolution you set.
 ```
 XRANDR_MODE_0=1024x768
