@@ -8,7 +8,12 @@ Still Here are some common types of problems and how to solve them -
 ## 1. Unable to log in with client
 This was one of the error that I faced while setting up virtual LTSP server. First, it prompts permanently added the ECDSA host key for IP address to list of kwown host. Later prompts `public key denied`
 	
-A solution is to add public key the user to .ssh folder on users home directory. Other solution is changing `password authentication no` to `password authentication yes` in `/etc/ssh/sshd_config`.
+A solution is to add public key the user to .ssh folder on users home directory. 
+Other solution is changing password authentication no to yes and then restart the service. You can use this block of code to do that
+```
+sed -i /etc/ssh/sshd_config -e "/Authentication no\$/ c PasswordAuthentication yes"
+service ssh restart
+```
 I have a blog post with all the details - [https://medium.com/@gajbhiyedeepanshu/solving-ltsp-client-not-able-to-login-issue](https://medium.com/@gajbhiyedeepanshu/solving-ltsp-client-not-able-to-login-issue-50384c98efbc)
 
 ## 2. Troubleshooting with a local root shell
