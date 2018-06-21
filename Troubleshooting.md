@@ -11,7 +11,8 @@ This was one of the error that I faced while setting up virtual LTSP server. Fir
 A solution is to add public key the user to .ssh folder on users home directory. 
 Other solution is changing password authentication no to yes and then restart the service. You can use this block of code to do that
 ```
-sed -i /etc/ssh/sshd_config -e "/Authentication no\$/ c PasswordAuthentication yes"
+sed -i /etc/ssh/sshd_config \
+    -e "/Authentication no\$/ c PasswordAuthentication yes"
 service ssh restart
 ```
 I have a blog post with all the details - [https://medium.com/@gajbhiyedeepanshu/solving-ltsp-client-not-able-to-login-issue](https://medium.com/@gajbhiyedeepanshu/solving-ltsp-client-not-able-to-login-issue-50384c98efbc)
