@@ -24,14 +24,17 @@ INIT_COMMAND_ROOT_HASH="sed 's!^root:[^:]*:!root:\$6\$p2LdWE6j\$PDd1TUzGvvIkj9SE
 ```
 Then you will able to login with username as `root` and password `qwer1234`
  
-   2.  Other way is also mentioned in ltsp-pnp page ubuntu. That is to add these lines in `/var/lib/tftpboot/ltsp/amd64/lts.conf`
-```
-SCREEN_02=shell
-SCREEN_07=ldm
-```
-The official guide suggests on using `CTRL+ALT+f2` to get to TTY to log in. But if you are on a VirtualBox that does not work. You have to use `RT_CTRL+f2`.
-
-
+   2.  Other way is also mentioned in ltsp-pnp page ubuntu. Run this command to open `lts.conf` 
+   
+   ```
+   sudo vim /var/lib/tftpboot/ltsp/amd64/lts.conf
+   ```
+   Paste the following in it
+   ```
+   SCREEN_02=shell
+   SCREEN_07=ldm
+   ```
+   Then open the ltsp client. The official guide suggests on using `CTRL+ALT+f2` to get to TTY to log in. But if you are on a VirtualBox that does not work. You have to use `RT_CTRL+f2`. Please note you don't need to reboot the client while following these steps
 
 ## 3. Blank screen when booted up and costantly reboot
 To avoid bug one can put this in `lts.conf`
