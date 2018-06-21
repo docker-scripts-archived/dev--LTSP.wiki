@@ -8,14 +8,14 @@ Here are some common types of problems and how to solve them -
 * [Getting low-resolution screen on client](https://github.com/docker-scripts/dev--LTSP/wiki/Troubleshooting#4-getting-low-resolution-screen-on-client)
 
 ## 1. Unable to log in with client
-This was one of the error that I faced while setting up virtual LTSP server. First, it prompts `permanently added the ECDSA host key for IP address to list of kwown host`. Later prompts `public key denied`
+This was one of the error that I faced while setting up virtual LTSP server. First, it prompts permanently added the ECDSA host key for IP address to list of kwown host. Later prompts `public key denied`
 A solution is to add public key the user to .ssh folder on users home directory. Other solution is changing `password authentication no` to `password authentication yes` in `/etc/ssh/sshd_config`.
 I have a blog post with all the details - [https://medium.com/@gajbhiyedeepanshu/solving-ltsp-client-not-able-to-login-issue-](https://medium.com/@gajbhiyedeepanshu/solving-ltsp-client-not-able-to-login-issue-50384c98efbc)
 
 ## 2. Troubleshooting with a local root shell
 This is how a root shell from ltsp client looks like - 
 ![root_shell](https://image.ibb.co/cBf75T/0001rootshell.png)
-It is very helpful for debugging the ltsp server from client. The client boot from the images in `/opt/ltsp/images/`. One can check ssh key, change root password, etc. There are two possible ways to get one -
+It is very helpful for debugging the ltsp server from the client. The client boot from the images in `/opt/ltsp/images/`. One can check ssh key, change the root password, etc. There are two possible ways to get one -
    1.  add this in `/var/lib/tftpboot/ltsp/amd64/lts.conf`
 ```
 INIT_COMMAND_ROOT_HASH="sed 's!^root:[^:]*:!root:\$6\$p2LdWE6j\$PDd1TUzGvvIkj9SE8wbw1gA/MD66tHHlStqi1.qyv860oK47UnKcafSKqGp7cbgZUPlgyPv6giCVyCSCdJt1b0:!' -i /etc/shadow"
