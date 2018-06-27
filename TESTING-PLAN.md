@@ -25,7 +25,7 @@ Here is a testing plan with all the possible cases of testing for project Virtua
 - While using standalone mode you should make sure is no external dhcp server running.
 - If you extensively want that dhcp server then you should switch to the normal mode of operation by making changes in `settings.sh`
 
-### client side
+## Client side
 - You can create ltsp client with running `client.sh`.
   + Make sure it has executable permission.
   + Also make sure it is being executed with root privileges
@@ -63,7 +63,7 @@ Here is a testing plan with all the possible cases of testing for project Virtua
 - You can set up your own proxy dhcp server. open the `dhcp/` directory and do a `vagrant up`
   + This vagrant box will provide network booting information to the client. but not provide IP address.
   + It also uses network address from the `setting.sh` so that it is in the same network as the ltsp-server and client.
-### Client side
+## Client side
 - You can create ltsp client with running `client.sh`.
   + Make sure it has executable permission.
   + Also make sure it is being executed with root privileges
