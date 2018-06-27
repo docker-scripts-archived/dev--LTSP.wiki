@@ -36,8 +36,6 @@ Here is a testing plan with all the possible cases of testing for project Virtua
 - There is an external dhcp server providing dhcp services.
 - In this case, you can turn off the dhcp server or switch to normal mode of operation of ltsp server
 
-Here is a testing plan with all the possible cases of testing for project Virtual LTSP Server
-
 #  Non-standalone
 ## Server side
 - In this mode, ltsp server does not provide dhcp services. it is usually done by router or external dhcp server. you can read about it here -
