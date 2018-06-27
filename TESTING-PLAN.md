@@ -71,7 +71,6 @@ Here is a testing plan with all the possible cases of testing for project Virtua
   + Also make sure it is being executed with root privileges
   + Then you can execute script with `./client.sh`
 - It gets the interface name and network address from `setting.sh`
-- If it says `could not read from the boot medium! system halted`. check the `net0` field. 
-- If it is using an ip address other then the one defined in `settings.sh` then this is a network related problem
+- If it does not even gets an IP address then it is then this is a network related problem
 - It is possible that dhcp server is running in a different network and ltsp server and client are in the same network
 - So one needs to run ltsp setup in the network in when dhcp server offers IP address.
