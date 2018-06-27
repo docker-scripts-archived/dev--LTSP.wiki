@@ -3,6 +3,7 @@ Here is a testing plan with all the possible cases of testing for project Virtua
 # Standalone
 ## Server side
 - In this mode, ltsp server provides DHCP services. you can read about it here -
+  + https://github.com/docker-scripts/dev--LTSP/wiki/LTSP-Modes-of-Operation
 - Open `settings.sh` with your favorite editor. 
 - By default, ltsp server will be set up in standalone mode of operation. as you can see `STANDALONE` variable is set to `yes`
 - You can also change the network address and `LAN_IP` of the ltsp server to whatever address you want. 
@@ -39,6 +40,7 @@ Here is a testing plan with all the possible cases of testing for project Virtua
 #  Non-standalone
 ## Server side
 - In this mode, ltsp server does not provide dhcp services. it is usually done by router or external dhcp server. you can read about it here -
+  + https://github.com/docker-scripts/dev--LTSP/wiki/LTSP-Modes-of-Operation
 - Open `settings.sh` with your favorite editor. 
 - By default, ltsp server is set up in standalone mode of operation. Change `STANDALONE` variable to `no` to enable non-standalone mode of operation
 - You can also change the network address and `LAN_IP` of the ltsp server to whatever address you want. 
