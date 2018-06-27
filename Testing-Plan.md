@@ -53,7 +53,7 @@ In this case the client and the dhcp server will be real ones, on a real LAN.
 This case can be tested only if there is no dhcp/gateway server on the LAN and the server can connect to internet through another interface (for example WiFi interface).
 
 1. Edit `settings.sh` and make sure that STANDALONE is set to "yes".
-1. Destroy the ltsp-server and then start it again: `vagrant destry ; vagrant up`
+1. Destroy the ltsp-server and then start it again: `vagrant destroy ; vagrant up`
 1. Start a ltsp client on the LAN, either directly or using the virtual ltsp-client
 1. **Perform all the checks described on the first section.**
 
@@ -64,7 +64,7 @@ This case can be tested only if there is no dhcp/gateway server on the LAN and t
 This case can be tested only if there is already a dhcp/gateway server on the LAN.
 
 1. Edit `settings.sh` and make sure that STANDALONE is set to "no". Also make sure that LAN_IP is in the range of the LAN to which we are connected.
-1. Destroy the ltsp-server and then start it again: `vagrant destry ; vagrant up`
+1. Destroy the ltsp-server and then start it again: `vagrant destroy ; vagrant up`
 1. Start a ltsp client on the LAN, either directly or using the virtual ltsp-client
 1. **Perform all the checks described on the first section.**
 
