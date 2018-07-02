@@ -7,11 +7,11 @@
     git clone https://github.com/docker-scripts/dev--LTSP.git -b bionic
     cd dev--LTSP
     ```
-2. Open `settings.sh`. You can specify mode of operation, IP address of the ltsp server and network address here.
+2. Open `settings.sh`. You can specify the mode of operation, IP address of the ltsp server.
 
 3. By default `STANDALONE` variable is set to `yes`. This means the default mode of operation is Standalone.
 
-4. You may change this to some other value if you have an existing DHCP server in the network.
+4. You can set it to no if you have an existing DHCP server in the network. You may also use the dhcp server provided in `dhcp` folder for testing purposes
 
 5. Set the `LAN_IP` variable to set the IP address of the LTSP server.
 
