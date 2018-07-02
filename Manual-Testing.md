@@ -25,16 +25,15 @@
 
 ## LTSP client
 
-1. Open virtualbox. Click `new`.
-
-1. Write name for you LTSP client. Click `next`.
-
-1. In Memory size set the RAM(recommended 512mb) you want and click `next`.
-
-1. Then in the hard disk selected **do not add a virtual hard disk**.
-
-1. Finally select `create`.
-
-1. This will create a LTSP client.
-
-1. After that go to `settings`. Select system setting and in boot order selected network checkbox and up select all other options
+1. Open VirtualBox. Click `new`.
+1. Give your client a name.
+1. Click next.
+1. In Memory size set the RAM you want for your client and click `next`.
+1. Then in the hard disk selected do not add a virtual hard disk.
+1. Finally hit `create`.
+1. This will create LTSP client.
+1. After that go to settings. Select system setting and in boot order selected network checkbox. This will allow a network boot.
+1. Then go to network and selected a bridged adapter and select network interface connected to LAN.
+1. Click advanced and set promiscuous mode to allow all.
+1. Click OK.
+1. Then click `start`. Now you can boot from virtual LTSP server.
