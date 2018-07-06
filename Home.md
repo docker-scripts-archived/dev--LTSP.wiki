@@ -8,5 +8,20 @@
    + https://www.vagrantup.com/docs/
    + http://wiki.ltsp.org/wiki/LTSPedia
 
-3. Create LTSP server and clients
+3. Mode of Operations
+   + https://github.com/docker-scripts/dev--LTSP/wiki/LTSP-Modes-of-Operation
+
+4. Create LTSP server and clients
    + https://github.com/docker-scripts/dev--LTSP#installation 
+ 
+5. Testing
+   + https://github.com/docker-scripts/dev--LTSP/wiki/Manual-Testing
+   + https://github.com/docker-scripts/dev--LTSP#automated-testing
+   + https://github.com/docker-scripts/dev--LTSP/wiki/Testing-Plan
+
+6. Troubleshooting
+   + https://github.com/docker-scripts/dev--LTSP/wiki/Troubleshooting
+   + https://github.com/docker-scripts/dev--LTSP/wiki/Troubleshooting-2
+
+7. Custom vagrantbox
+   + https://github.com/docker-scripts/dev--LTSP/wiki/Building-Custom-Vagrant-box
