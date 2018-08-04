@@ -52,9 +52,12 @@ In this case the client and the dhcp server will be real ones, on a real LAN.
 
 This case can be tested only if there is no dhcp/gateway server on the LAN and the server can connect to internet through another interface (for example WiFi interface).
 
-1. Edit `settings.sh` and make sure that STANDALONE is set to "yes".
-1. Destroy the ltsp-server and then start it again: `vagrant destroy ; vagrant up`
-1. Start a ltsp client on the LAN, either directly or using the virtual ltsp-client
+1. Open `settings.sh`
+1. Change the `STANDALONE` variable to `yes`
+1. Change the `LAN_IP` variable to whichever IP address you want for ltsp server and save it.
+1. Do a `vagrant up` from the terminal
+1. You will have ltsp-server setup in standalone mode
+1. Do a `./client.sh` to start the virtual client or you can create one manually.
 1. **Perform all the checks described on the first section.**
 
 **Note:** Before starting a virtual ltsp-client on the LAN, we should edit the corresponding `settings.sh` and make sure that LAN_IF has the name of the interface that is actually connected to the LAN.
@@ -64,8 +67,9 @@ This case can be tested only if there is no dhcp/gateway server on the LAN and t
 This case can be tested only if there is already a dhcp/gateway server on the LAN.
 
 1. Edit `settings.sh` and make sure that STANDALONE is set to "no". Also make sure that LAN_IP is in the range of the LAN to which we are connected.
+1. Set the interface you want to use by changing `LAN_IF` and save it.
 1. Destroy the ltsp-server and then start it again: `vagrant destroy ; vagrant up`
-1. Start a ltsp client on the LAN, either directly or using the virtual ltsp-client
+1. Start a ltsp client on the LAN, either directly or using the `client.sh`
 1. **Perform all the checks described on the first section.**
 
 **Note:** The same thing as in the standalone case applies for starting a virtual ltsp-client on the LAN
