@@ -11,13 +11,11 @@
 3. Mode of Operations
    + https://github.com/docker-scripts/dev--LTSP/wiki/LTSP-Modes-of-Operation
 
-4. Create LTSP server and clients for normal mode
+4. Create LTSP server and clients for normal mode and standalone mode
    + https://github.com/docker-scripts/dev--LTSP#installation-for-normal-mode
-
-5. Create LTSP server and clients for standalone mode
    + https://github.com/docker-scripts/dev--LTSP#installation-for-standalone-mode 
 
-6. Testing
+5. Testing
    + https://github.com/docker-scripts/dev--LTSP/wiki/Manual-Testing
    + https://github.com/docker-scripts/dev--LTSP#automated-testing
    + https://github.com/docker-scripts/dev--LTSP/wiki/Testing-Plan
